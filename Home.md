@@ -1,8 +1,8 @@
-# Serene Shrubbery
+![Logo](https://cdn.modrinth.com/data/cached_images/605ab7366842b0693464de36e0e7bd64eb5880af.png)
 
-A Minecraft Fabric mod that adds beautiful decorative flowers, hybrid breeding mechanics, and interactive bloom baskets to your world.
+<p align="center">A Minecraft Fabric mod that adds beautiful decorative flowers, hybrid breeding mechanics, and interactive bloom baskets to your world.<p>
 
----
+![---](https://cdn.modrinth.com/data/cached_images/a537412080c3637ad3f21ccd0fc98c288ef3d923.png)
 
 ## Table of Contents
 
@@ -27,7 +27,7 @@ A Minecraft Fabric mod that adds beautiful decorative flowers, hybrid breeding m
 - [Advancements](#advancements)
 - [Crafting Recipes](#crafting-recipes)
 
----
+![---](https://cdn.modrinth.com/data/cached_images/a537412080c3637ad3f21ccd0fc98c288ef3d923.png)
 
 ## Features Overview
 
@@ -47,7 +47,7 @@ All flowers can be composted and used for crafting dyes!
 
 **Bee Compatibility:** All Serene Shrubbery flowers are fully compatible with bees - bees will pollinate them just like vanilla flowers!
 
----
+![---](https://cdn.modrinth.com/data/cached_images/a537412080c3637ad3f21ccd0fc98c288ef3d923.png)
 
 ## Flowers
 
@@ -150,7 +150,7 @@ Unique flowers that can grow additional blooms when bone meal is applied. Found 
 | Butterfly Bush | Produces floating butterfly particles | Flower Forest and Meadows |
 | Twinflower | Delicate paired blooms | Forests |
 
----
+![---](https://cdn.modrinth.com/data/cached_images/a537412080c3637ad3f21ccd0fc98c288ef3d923.png)
 
 ## Bloom Baskets
 
@@ -186,7 +186,7 @@ Bloom Baskets are decorative containers designed to hold pansies. They're perfec
 - Breaking an empty basket drops the basket
 - Breaking a filled basket drops both the basket AND the flower separately
 
----
+![---](https://cdn.modrinth.com/data/cached_images/a537412080c3637ad3f21ccd0fc98c288ef3d923.png)
 
 ## Hybrid Breeding
 
@@ -273,7 +273,7 @@ Special Halloween variants can only be bred in **dark locations** (light level 4
 
 *Tip: Breed these flowers underground or in enclosed dark rooms!*
 
----
+![---](https://cdn.modrinth.com/data/cached_images/a537412080c3637ad3f21ccd0fc98c288ef3d923.png)
 
 ## World Generation
 
@@ -292,7 +292,7 @@ Serene Shrubbery flowers spawn naturally in appropriate biomes:
 | Butterfly Bush | Flower Forests, Meadows, Plains |
 | Twinflower | Birch Forests, Dark Forests, Cherry Groves |
 
----
+![---](https://cdn.modrinth.com/data/cached_images/a537412080c3637ad3f21ccd0fc98c288ef3d923.png)
 
 ## Advancements
 
@@ -338,7 +338,7 @@ Complete these advancements to track your progress!
 - **Type:** Challenge
 - **Reward:** 15 XP
 
----
+![---](https://cdn.modrinth.com/data/cached_images/a537412080c3637ad3f21ccd0fc98c288ef3d923.png)
 
 ## Crafting Recipes
 
@@ -368,7 +368,7 @@ All flowers can be crafted into dyes:
 
 All flowers have a **65% chance** to add a layer when placed in a composter.
 
----
+![---](https://cdn.modrinth.com/data/cached_images/a537412080c3637ad3f21ccd0fc98c288ef3d923.png)
 
 ## Tips & Tricks
 
@@ -384,7 +384,7 @@ All flowers have a **65% chance** to add a layer when placed in a composter.
 - **Watch for butterflies** around Butterfly Bushes - they produce beautiful particle effects!
 - **Crown Cacti hurt!** Be careful when harvesting them
 
----
+![---](https://cdn.modrinth.com/data/cached_images/a537412080c3637ad3f21ccd0fc98c288ef3d923.png)
 
 ## Version Support
 
@@ -394,6 +394,6 @@ Serene Shrubbery (Fabric) supports multiple Minecraft versions:
 - Minecraft 1.21.4 (Fabric)
 - Minecraft 1.21.11 (Fabric)
 
----
+![---](https://cdn.modrinth.com/data/cached_images/a537412080c3637ad3f21ccd0fc98c288ef3d923.png)
 
 *Happy Gardening!*
