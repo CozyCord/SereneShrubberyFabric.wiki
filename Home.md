@@ -1,4 +1,4 @@
-![Logo](https://cdn.modrinth.com/data/cached_images/605ab7366842b0693464de36e0e7bd64eb5880af.png)
+![Logo](https://cdn.modrinth.com/data/cached_images/38f988fe6f99b51490b9c2b70e0b8b83624b3982.png)
 
 <p align="center">A Minecraft Fabric mod that adds beautiful decorative flowers, hybrid breeding mechanics, and interactive bloom baskets to your world.<p>
 
